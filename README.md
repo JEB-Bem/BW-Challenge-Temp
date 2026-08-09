@@ -3,14 +3,14 @@
 ## 出题
 
 请修改题目目录名，填写 [题目信息](./Challenge-Name/README.md) 和 [配置信息](./Challenge-Name/config.yml)
-- 如果这是一个容器题目，请将容器编译相关文件放置在 [<Challenge-Name>/build/](./Challenge-Name/build/) 目录下，如果这个题目还有附件，请将附件放置于 [<Challenge-name>/attachments/](./Challenge-Name/attachments/) 中.
-- 如果这是一个附件题目，请将附件放置于 [<Challenge-name>/attachments/](./Challenge-Name/attachments/) 中.
+- 如果这是一个容器题目，请将容器编译相关文件放置在 [build/](./Challenge-Name/build/) 目录下，如果这个题目还有附件，请将附件放置于 [attachments/](./Challenge-Name/attachments/) 中.
+- 如果这是一个附件题目，请将附件放置于 [attachments/](./Challenge-Name/attachments/) 中.
 
 ### 题目类型
 
 - 容器：平台向选手下发容器（统一为动态容器,即每个选手拥有一个容器）解题
 - 静态附件：可以有多个附件，但只有 **1** 个 Flag
-- 动态附件：**每个附件（这意味着多个附件需要打包）**对应一个 Flag
+- 动态附件：**每个附件**（这意味着多个附件需要打包）对应一个 Flag
 
 ### Flag 设置
 
