@@ -1,6 +1,6 @@
 ---
 Author: XXXX
-Difficulty: 0.9  #0.1~1.0 题目越难值越低
+Difficulty: 0.9  #0.1~1.0 题目越难值越大
 # Misc, Crypto, Pwn, Web, Reverse, Mobile,
 # Blockchain, Forensics, PPC, AI, Pentest, OSINT
 Category: Web
